@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #dbd9bc;
+
+    
+    display: flex;
+    justify-content: center;  
+    align-items: flex-start;  
+    min-height: 100vh;
+}
+
+/* Tarjeta de contenido */
+.card {
+    background-color: #fdfaf0;
+    margin-top: 40px;
+    padding: 24px 32px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    max-width: 600px;
+    width: 90%;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-top: 0;
+}
+
+h2 {
+    color: #16a085;
+    margin-bottom: 8px;
+}
+
+h3 {
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+/* Lista de ingredientes */
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+/* Link de volver */
+.volver {
+    margin-top: 16px;
+}
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #5b2a86;
+}
+
+a:hover {
+    text-decoration: underline;
+}
